@@ -108,6 +108,18 @@
         .toast-exit {
             transform: translateY(120%);
             opacity: 0;
+        }/* Fix oversized shapes/emblems on mobile portrait */
+        @media (max-width: 768px) and (orientation: portrait) {
+            #home svg:not(header svg),
+            #home [class*="emblem"],
+            #home [class*="badge"],
+            #home [class*="hex"] {
+                max-width: 140px !important;
+                max-height: 140px !important;
+                transform: none !important;
+                position: relative !important;
+                top: auto !important;
+            }
         }
     </style>
 </head>
